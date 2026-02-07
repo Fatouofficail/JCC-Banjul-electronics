@@ -1,0 +1,233 @@
+/* 1. CSS Reset & Base Styles */
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    font-size: 16px; 
+    background-color: #F5F5F5;
+}
+
+.active {
+    background-color: #007bff;
+    padding: 7px 10px;
+    border-radius: 5px;
+
+}
+
+/* Header */
+header {
+    color: white;
+}
+
+.nav-wrap {
+    display: flex;
+    justify-content: space-between;
+    background-color: #0D0D1A;
+    padding: 20px 100px;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+nav a {
+ text-decoration: none;
+ color: white;
+}
+
+p, ul {
+    color: #333333;
+
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+
+.hero {
+    text-align: center;
+    background-image: url(./images/store.jpg); 
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: overlay;
+    background-position: center;
+    height: 60vh;
+    background-size: cover;
+    color: white;
+    padding: 90px;
+    margin-bottom: 40px;
+}
+
+.hero p {
+    color: white;
+}
+
+button {
+    background-color: #007bff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 15px;
+
+}
+
+button a {
+    text-decoration: none;
+    color: #ffff;
+}
+
+
+section h2 {
+    border-bottom: 2px solid #ff6600;
+    font-size: 1.5em;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.card {
+    background-color: white ;
+    border: 1px solid #DDDDDD;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+.why-us h2 {
+    margin: 10px 0;
+}
+
+section img{
+    width: 350px;
+    border-radius: 5px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.brands-we-carry {
+    /* background-color: black; */
+    margin-top: 30px;
+}
+
+/* Visit Our Store Secton */
+.visit-store-section {
+     background-color: #e2f1ff;
+     margin-block: 30px;
+     padding: 20px;
+     border-radius: 10px;
+}
+
+
+/* Footer */
+footer {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+    font-size: 0.8em;
+}
+
+footer a {
+    color: #ff6600;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer {
+     background-color: #1a1a1a; /* dark navy background:  */ 
+     color: #ffffff;
+     text-align: center;
+     padding: 10px;
+     font-family: sans-serif;
+     font-size: 14px;
+}
+
+footer .copyright {
+    color: #cccccc;
+    margin-bottom: 5px;
+}
+
+footer .socail-links {
+    color: #ff4500; /* orangr for links */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer p {
+    color: white;
+}
+
+
+/* About page styles */
+
+.about-hero {
+    background-color: #007bff;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.about-hero p {
+    color: white;
+}
+
+.about-page section {
+    margin: 30px auto;
+}
+
+.why-choose-us {
+    background-color:#e2f1ff;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* Contact page styles */
+
+.contact-page section {
+    margin: 30px auto;
+}
+
+.contact-us-section label, .contact-us-section textarea {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.contact-us-section input, .contact-us-section textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+/* Contact informatoin box */
+
+.contact-info {
+    background-color: #e2f1ff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+/* .contact-info h2 {
+    color: #007bff;
+    border-bottom: 2px solid;
+    padding-bottom: 5px;
+} */
+
+/* .contact-info p {
+    margin: 20px;
+} */
+
